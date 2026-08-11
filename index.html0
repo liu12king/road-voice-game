@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>路德之聲 Online</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, "Microsoft JhengHei", sans-serif;
+            background: #111827;
+            color: white;
+            text-align: center;
+        }
+
+        .game {
+            max-width: 900px;
+            margin: auto;
+            padding: 40px 20px;
+        }
+
+        h1 {
+            font-size: 42px;
+        }
+
+        .subtitle {
+            color: #cbd5e1;
+            margin-bottom: 40px;
+        }
+
+        button {
+            display: block;
+            width: 260px;
+            margin: 15px auto;
+            padding: 16px;
+            border: none;
+            border-radius: 10px;
+            font-size: 18px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            transform: scale(1.03);
+        }
+
+        #message {
+            margin-top: 30px;
+            font-size: 20px;
+            color: #facc15;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="game">
+
+    <h1>🔊 路德之聲 Online</h1>
+
+    <div class="subtitle">
+        歡迎來到聲音的世界
+    </div>
+
+    <button onclick="startGame()">
+        🎮 開始遊戲
+    </button>
+
+    <button onclick="todayVoice()">
+        🔊 今日聲音
+    </button>
+
+    <button onclick="ranking()">
+        🏆 排行榜
+    </button>
+
+    <div id="message"></div>
+
+</div>
+
+<script>
+
+function startGame() {
+    document.getElementById("message").innerHTML =
+        "🏰 歡迎來到路德之聲城鎮！";
+}
+
+function todayVoice() {
+    document.getElementById("message").innerHTML =
+        "🔊 今日問題：如果所有人都認為你錯了，你還會表達自己的想法嗎？";
+}
+
+function ranking() {
+    document.getElementById("message").innerHTML =
+        "🏆 排行榜功能即將開放！";
+}
+
+</script>
+
+</body>
+</html>
